@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pregled i ocene</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #D8F3DC;
+            font-family: sans-serif;
+            padding-top: 70px;
+            padding-bottom: 60px;
+            margin: 0;
+            color: #081C15;
+            font-weight: 700;
+        }
+
+        .top-banner {
+            background-color: #80d2a2;
+            padding: 0.75rem 1rem;
+            display: flex;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #081C15;
+            line-height: 1;
+        }
+        .logo-img {
+            height: 66px;
+            width: auto;
+            margin-right: 20px;
+        }
+        .header-title {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 700;
+        }
+        .back-img {
+            height: 23px;
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .information-section {
+            background-color: #B7E4C7;
+            font-style: italic;
+            font-weight: 400;
+            font-size: 18px;
+            color: #081C15;
+            margin-top: 64px;
+            margin-bottom: 20px;
+            padding-top: 12px;
+            padding-bottom: 6px;
+        }
+
+        .tour-card {
+            margin: 50px 20px;
+            padding: 60px 30px 40px 30px;
+            font-size: 18px;
+            font-style: italic;
+            font-weight: 400;
+        }
+        .tour-card p {
+            margin-bottom: 0;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .tour-card ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+            line-height: 1.2;
+        }
+        
+        #star{
+            font-weight: 400;
+            margin-top: 24px;
+            margin-bottom: 0;
+            margin-left: 6px;
+        }
+        #comments{
+            margin-left: 10px;
+        }
+
+        .crown-icon {
+            display: block;
+            margin: 30px auto 0 auto;
+            height: 33px;
+        }
+        .tour-image {
+            display: block;
+            margin: 0 auto;
+            width: 97px;
+            height: 65px;
+            border-radius: 111.5px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="top-banner">
+        <a href="tourList.html">
+            <img src="imgs/icons/arrow.png" alt="Nazad" class="back-img">
+        </a>
+        <img src="imgs/icons/list.png" alt="Spisak tura" class="logo-img"/>
+        <h5 class="header-title">SPISAK TURA</h5>
+    </div>
+
+    <!-- Information -->
+    <div class="information-section text-center">
+        <h6>PREGLED I OCENE</h6>
+    </div>
+
+    <!-- Tour Card -->
+    <div class="tour-card">
+        <p>1. Mileva: We are on rock</p>
+        <ul>
+            <li>Ocena: 9.6</li>
+        </ul>
+        <p id="star">*Komentari:</p>
+        <ul id="comments">
+            <li>Avram: Sve bilo ok</li>
+            <li>Luka: Ništa specijalno</li>
+            <li>Mitra: Bomba</li>
+        </ul>
+    </div>
+
+    <!-- Crown and Image -->
+    <img src="imgs/icons/crown.png" alt="Kruna" class="crown-icon">
+    <img src="imgs/tour-mileva.jpg" alt="Slika ture" class="tour-image">
+    
+
+</body>
+</html>

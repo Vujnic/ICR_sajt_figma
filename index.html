@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Početna stranica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <style>
+        body {
+            background-color: #D8F3DC;
+            font-family: sans-serif;
+            padding-top: 70px;
+            padding-bottom: 60px;
+            margin: 0;
+            color: #081C15;
+            font-weight: 700;
+        }
+
+        .top-banner {
+            background-color: #80d2a2;
+            padding: 0.75rem 1rem;
+            display: flex;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #081C15;
+            line-height: 1;
+        }
+        .logo-img {
+            height: 66px;
+            width: auto;
+            margin-right: 20px;
+        }
+        .header-title {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .description {
+        text-align: center;
+        padding: 25px 39px;
+        font-size: 13px;
+        font-style: italic;
+        }
+
+        .action-button {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background-color: #74C69D;
+            border: 1px solid #081C15;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: auto;
+        }
+        .action-button img {
+            width: 60px;
+            height: auto;
+        }
+        .row.text-center {
+            margin-left: 30px;
+            margin-right: 30px;
+        }
+
+        .map-section img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .footer-fixed {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #74C69D;
+            border-top: 1px solid #081C15;
+            padding: 0.75rem 1rem;
+            text-align: center;
+            z-index: 1000;
+        }
+        .footer-fixed a {
+        text-decoration: none;
+        color: #081C15;
+        font-size: 12px;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="top-banner">
+        <img src="imgs/icons/tower.png" alt="logo" class="logo-img"/>
+        <h5 class="header-title">OTKRIJ SVOJ GRAD NA<br />SVOJ NAČIN</h5>
+    </div>
+
+    <!-- Main Image -->
+    <img src="imgs/petrovaradin.jpg" class="img-fluid" alt="Petrovaradinska tvrđava" />
+
+    <!-- Description -->
+    <div class="description">
+        <p>
+        <strong>
+            APLIKACIJA KOJA VAM POMAŽE DA ISTRAŽITE KULTURNE I TURISTIČKE DOGAĐAJE I
+            REZERVIŠETE TURE - BRZO I JEDNOSTAVNO!
+        </strong>
+        </p>
+    </div>
+
+    <!-- Buttons -->
+    <div class="container mb-4">
+        <div class="row text-center">
+        <div class="col">
+            <a href="creatingTour.html" class="action-button mb-2">
+                <img src="imgs/icons/plus.png" alt="Kreiraj turu" />
+            </a>
+            <p class="fw-bold">KREIRANJE<br />TURE</p>
+        </div>
+        <div class="col">
+            <a href="tourList.html" class="action-button mb-2">
+                <img src="imgs/icons/list.png" alt="Spisak tura" />
+            </a>
+            <p class="fw-bold">SPISAK<br />TURA</p>
+        </div>
+        </div>
+    </div>
+
+    <!-- Map image -->
+    <div class="map-section">
+        <img src="imgs/map.png" alt="Mapa grada" />
+    </div>
+
+    <!-- Footer-->
+    <div class="footer-fixed d-flex justify-content-between text-center">
+        <a href="#" class="flex-fill">O NAMA</a>
+        <a href="#" class="flex-fill">KONTAKT</a>
+        <a href="#" class="flex-fill">SRP\ENG</a>
+    </div>
+
+</body>
+</html>
